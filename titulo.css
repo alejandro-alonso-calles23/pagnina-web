@@ -1,0 +1,280 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabezera o header*/
+
+
+/* Barra */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #198754;
+    padding: 10px 40px;
+    color: rgb(255, 255, 255);
+}
+
+/* <!-- Menú de navegación --> */
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* imagenes de menu */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+}
+
+.avatar {
+    height: 60px;
+    width: auto;
+}
+
+
+
+/* contenido principal */
+main {
+    flex: 1;
+}
+
+.titulo1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    font-size: 36px;
+}
+
+.label2 {
+    position: relative;
+    left: 270px;
+    font-size: 15px;
+    color: #000000;
+    font-weight: 600;
+    font-size: 25px;
+}
+
+
+button {
+    background-color: #198754;
+    /* verde */
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    left: 680px;
+    margin: 20px;
+
+}
+
+/* efecto al pasar el mouse */
+button:hover {
+    background-color: #157347;
+    transform: scale(1.05);
+}
+
+/* efecto al hacer clic */
+button:active {
+    transform: scale(0.95);
+}
+
+input[type="file"] {
+    padding: 12px;
+    border: 2px solid #198754;
+    border-radius: 8px;
+    background-color: white;
+    transition: 0.3s;
+    position: relative;
+    left: 280px;
+    margin: 20px;
+    font-size: 18px;
+}
+
+input[type="file"]:hover {
+    background-color: #e9f7ef;
+}
+
+
+.form-archivo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* boton para ver el pdf*/
+.btnVisualizar {
+    background-color: #198754;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    top: 210px;
+    left: 950px;
+}
+
+
+/* Pie de pagina */
+
+.footer {
+    background-color: #198754;
+    color: rgb(0, 0, 0);
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.footer-contenedor {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+.footer-logo h2 {
+    color: #39ff14;
+}
+
+.footer-links a {
+    display: block;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    margin: 5px 0;
+}
+
+.footer-links a:hover {
+    color: #39ff14;
+}
+
+.footer-copy {
+    text-align: center;
+    border-top: 1px solid rgb(0, 0, 0);
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+/* FONDO OSCURO DEL MODAL */
+
+.modal{
+display:none;
+position:fixed;
+z-index:1;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background-color:rgba(0,0,0,0.6);
+}
+
+/* CAJA PRINCIPAL DEL MODAL */
+
+
+.modal-contenido{
+
+background:white;
+margin:8% auto;
+width:420px;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0px 0px 15px rgba(0,0,0,0.4);
+
+}
+
+/* ============================= */
+/* BARRA SUPERIOR DEL MODAL */
+/* ============================= */
+
+.modal-header{
+
+background-color:#198754;
+color:white;
+padding:15px 20px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+/* título del modal */
+
+.modal-header h3{
+
+margin:0;
+font-size:20px;
+
+}
+
+/* ============================= */
+/* BOTON CERRAR */
+/* ============================= */
+
+.cerrar{
+
+font-size:26px;
+cursor:pointer;
+font-weight:bold;
+
+}
+
+.cerrar:hover{
+
+color:#000;
+
+}
+
+/* ============================= */
+/* CONTENIDO DEL MODAL */
+/* ============================= */
+
+.modal-body{
+
+padding:20px;
+font-size:16px;
+
+}
+
+.modal-body p{
+
+margin:10px 0;
+border-bottom:1px solid #eee;
+padding-bottom:5px;
+
+}
+
+
+.cerrar{
+
+float:right;
+font-size:28px;
+cursor:pointer;
+
+}
